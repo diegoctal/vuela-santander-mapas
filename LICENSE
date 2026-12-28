@@ -1,0 +1,26 @@
+Este repositorio reúne contenidos con licencias distintas.
+
+1. data/*.geojson (edificios, calles, costa, árboles, lugares y monumentos)
+   Base de datos derivada de OpenStreetMap.
+   © colaboradores de OpenStreetMap. Open Database License (ODbL) 1.0:
+   https://opendatacommons.org/licenses/odbl/1-0/
+   Los contenidos individuales se rigen por la Database Contents License (DbCL) 1.0.
+   Las cotas de los edificios y la forma de los tejados se han calculado además con:
+   «Obra derivada de MDT05 y MDT25 CC-BY 4.0 scne.es» y «Obra derivada de PNOA CC-BY 4.0 scne.es».
+
+2. terrain/*.tif
+   Obra derivada de MDT05 y MDT25 CC-BY 4.0 scne.es (© Instituto Geográfico Nacional).
+   Creative Commons Reconocimiento 4.0: https://creativecommons.org/licenses/by/4.0/
+
+3. models/*.glb
+   Obra propia. Creative Commons Reconocimiento 4.0 (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+   Atribución: «Modelos 3D de Vuela Santander (vuelasantander.es)».
+   Los modelos se han hecho con datos de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL)
+   y con «Obra derivada de PNOA CC-BY 4.0 scne.es». Esas atribuciones también deben mantenerse.
+
+   Contenido de terceros. La licencia cubre el trabajo de modelado, no los derechos de terceros:
+   - logotipos, rótulos y marcas, por ejemplo el logotipo de NTT DATA o los nombres de hoteles y bancos;
+   - esculturas y monumentos con autor, por ejemplo Los Raqueros o Neptuno Niño;
+   - la arquitectura de edificios protegidos por derechos de autor.
+   Quien reutilice los modelos es responsable de comprobar esos derechos para su uso concreto.
