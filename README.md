@@ -1,6 +1,12 @@
 # Santander en 3D: datos del mapa base
 
-Mapa base en 3D de Santander (Cantabria): edificios con altura, calles, costa y muelles, arbolado, relieve, nombres de lugares y modelos 3D de 46 monumentos. Son los datos con los que está hecho el mapa de [vuelasantander.es](https://vuelasantander.es), sin nada del juego.
+**Español** · [English](README.en.md)
+
+![Edificios del centro de Santander en 3D, hechos con estos datos](docs/preview.jpg)
+
+![La ciudad entera vista desde la bahía](docs/preview_city.jpg)
+
+Mapa base en 3D de Santander (Cantabria): edificios en 3D, calles, costa y muelles, arbolado, relieve, nombres de lugares y modelos 3D de 46 monumentos. Son los datos con los que está hecho el mapa de [vuelasantander.es](https://vuelasantander.es), sin nada del juego.
 
 ## Contenido
 
@@ -14,6 +20,7 @@ Mapa base en 3D de Santander (Cantabria): edificios con altura, calles, costa y 
 | `data/landmarks.geojson` | GeoJSON, puntos | 46 monumentos con su modelo 3D |
 | `terrain/terrain_city.tif` | GeoTIFF float32 | Relieve de la ciudad, unos 21 m por celda |
 | `terrain/terrain_horizon.tif` | GeoTIFF float32 | Relieve de la bahía, Somo y Peña Cabarga, a menor resolución |
+| `models/buildings.glb` | glTF 2.0 binario | Todos los edificios en 3D, con paredes y tejados, listos para cargar |
 | `models/*.glb` | glTF 2.0 binario | Modelos de monumentos; `*_hi.glb` es la versión de alto detalle |
 | `data/manifest.json` | JSON | Recuentos, sistemas de referencia, límites y fuentes |
 
@@ -52,6 +59,12 @@ Los vectores están en **EPSG:4326** (lon, lat) y el relieve en **EPSG:25830** (
 - `rotation_y_deg`: giro sobre el eje vertical, en grados, en sentido antihorario visto desde arriba. Con 0, el eje −Z del modelo apunta al norte de la cuadrícula UTM 30N y el +X al este.
 - `replaces_footprints_within_m`: se quitan de `buildings` las huellas cuyo **centroide** cae a menos de esa distancia del punto.
 - `replaces_footprints_at`: se quitan las huellas cuyo **centroide** está a menos de 6 m de esos puntos.
+
+**Edificios en 3D** (`models/buildings.glb`)
+- Salen de `data/buildings.geojson`: paredes del pie a la cornisa y tejado. Los de cuatro lados llevan tejado a cuatro aguas; el resto, faldones hasta una corona plana. Sin texturas: un material para las paredes y otro para los tejados.
+- No incluye las huellas que sustituyen los monumentos, así que se puede cargar junto a ellos.
+- X = este, Y = altitud sobre el mar, Z = sur, en metros. En UTM 30N: E = 435500 + X y N = 4813000 − Z.
+- No lleva normales: se sombrea plano, como pide glTF.
 
 **Modelos**
 - Están en metros y tienen el eje Y hacia arriba.
